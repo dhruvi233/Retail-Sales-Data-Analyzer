@@ -1,0 +1,21 @@
+Date,Product,Category,Price,Quantity Sold,Total Sales
+2026-01-01,Laptop,Electronics,50000,2,100000
+2026-01-02,Mouse,Electronics,500,10,5000
+2026-01-03,Keyboard,Electronics,1200,5,6000
+2026-01-04,T-Shirt,Clothing,800,8,6400
+2026-01-05,Jeans,Clothing,1500,4,6000
+2026-01-06,Shoes,Footwear,2500,3,7500
+2026-01-07,Watch,Accessories,3000,2,6000
+2026-01-08,Headphones,Electronics,2000,6,12000
+2026-01-09,Dress,Clothing,1800,5,9000
+2026-01-10,Bag,Accessories,1200,7,8400
+2026-01-11,Laptop,Electronics,50000,1,50000
+2026-01-12,Mouse,Electronics,500,15,7500
+2026-01-13,Jeans,Clothing,1500,6,9000
+2026-01-14,Shoes,Footwear,2500,4,10000
+2026-01-15,Watch,Accessories,3000,3,9000
+2026-01-16,Keyboard,Electronics,1200,8,9600
+2026-01-17,T-Shirt,Clothing,800,10,8000
+2026-01-18,Headphones,Electronics,2000,4,8000
+2026-01-19,Bag,Accessories,1200,5,6000
+2026-01-20,Dress,Clothing,1800,3,5400
